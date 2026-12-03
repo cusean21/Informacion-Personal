@@ -14,7 +14,7 @@
 
     <!-- Datos de la web (el "canal") -->
     <title>Portfolio de Antonio Cuevas</title>
-    <link>https://tuusuario.github.io/</link>
+    <link>https://cusean21.github.io/Informacion-Personal</link>
     <description>Novedades de mi portfolio personal: estudios, hobbies y lo que voy aprendiendo en 1.º de ASIR.</description>
     <language>es-es</language>
     <lastBuildDate>Fri, 06 Nov 2026 10:00:00 +0100</lastBuildDate>
@@ -23,28 +23,28 @@
          Para añadir otra, copia desde la etiqueta item hasta su cierre y cambia los datos -->
     <item>
       <title>Ya está online mi portfolio</title>
-      <link>https://tuusuario.github.io/#inicio</link>
+      <link>https://cusean21.github.io/Informacion-Personal/#inicio</link>
       <description>Mi portfolio personal ya está publicado, con cabecera, barra lateral, secciones de estudios y hobbies, y dos estilos para elegir.</description>
       <pubDate>Fri, 06 Nov 2026 10:00:00 +0100</pubDate>
-      <guid>https://tuusuario.github.io/#inicio</guid>
+      <guid>https://cusean21.github.io/Informacion-Personal/#inicio</guid>
     </item>
 
     <!-- ===== NOTICIA 2 ===== -->
     <item>
       <title>Nueva sección: Estudios</title>
-      <link>https://tuusuario.github.io/#estudios</link>
+      <link>https://cusean21.github.io/Informacion-Personal/#estudios</link>
       <description>Cuento mi recorrido educativo: ESO, Bachillerato Tecnológico y 1.º de ASIR.</description>
       <pubDate>Thu, 05 Nov 2026 10:00:00 +0100</pubDate>
-      <guid>https://tuusuario.github.io/#estudios</guid>
+      <guid>https://cusean21.github.io/Informacion-Personal/#estudios</guid>
     </item>
 
     <!-- ===== NOTICIA 3 ===== -->
     <item>
       <title>Nueva sección: Hobbies</title>
-      <link>https://tuusuario.github.io/#hobbies</link>
+      <link>https://cusean21.github.io/Informacion-Personal/#hobbies</link>
       <description>Lo que hago en mi tiempo libre: videojuegos, música y deporte.</description>
       <pubDate>Wed, 04 Nov 2026 10:00:00 +0100</pubDate>
-      <guid>https://tuusuario.github.io/#hobbies</guid>
+      <guid>https://cusean21.github.io/Informacion-Personal/#hobbies</guid>
     </item>
 
   </channel>
