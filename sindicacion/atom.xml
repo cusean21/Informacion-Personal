@@ -8,16 +8,16 @@
      - Es obligatorio un id único para el feed y para cada entrada.
      - Los enlaces se escriben como atributo: link href="..."
 
-     MODIFICA: cambia https://tuusuario.github.io/ por tu dirección real en TODOS los sitios. -->
+     MODIFICA: cambia https://cusean21.github.io/Informacion-Personal/ por tu dirección real en TODOS los sitios. -->
 
 <feed xmlns="http://www.w3.org/2005/Atom">
 
   <!-- Datos de la web -->
   <title>Portfolio de Antonio Cuevas</title>
   <subtitle>Novedades de mi portfolio personal: estudios, hobbies y lo que voy aprendiendo en 1.º de ASIR.</subtitle>
-  <link href="https://tuusuario.github.io/atom.xml" rel="self"/>
-  <link href="https://tuusuario.github.io/"/>
-  <id>https://tuusuario.github.io/</id>
+  <link href="https://cusean21.github.io/Informacion-Personal/sindicacion/atom.xml" rel="self"/>
+  <link href="https://cusean21.github.io/Informacion-Personal/"/>
+  <id>https://cusean21.github.io/Informacion-Personal/</id>
   <updated>2026-11-06T10:00:00+01:00</updated>
   <author>
     <name>Antonio Cuevas</name>
@@ -27,8 +27,8 @@
        Para añadir otra, copia desde la etiqueta entry hasta su cierre y cambia los datos -->
   <entry>
     <title>Ya está online mi portfolio</title>
-    <link href="https://tuusuario.github.io/#inicio"/>
-    <id>https://tuusuario.github.io/#inicio</id>
+    <link href="https://cusean21.github.io/Informacion-Personal/#inicio"/>
+    <id>https://cusean21.github.io/Informacion-Personal/#inicio</id>
     <updated>2026-11-06T10:00:00+01:00</updated>
     <summary>Mi portfolio personal ya está publicado, con cabecera, barra lateral, secciones de estudios y hobbies, y dos estilos para elegir.</summary>
   </entry>
@@ -36,8 +36,8 @@
   <!-- ===== NOTICIA 2 ===== -->
   <entry>
     <title>Nueva sección: Estudios</title>
-    <link href="https://tuusuario.github.io/#estudios"/>
-    <id>https://tuusuario.github.io/#estudios</id>
+    <link href="https://cusean21.github.io/Informacion-Personal/#estudios"/>
+    <id>https://cusean21.github.io/Informacion-Personal/#estudios</id>
     <updated>2026-11-05T10:00:00+01:00</updated>
     <summary>Cuento mi recorrido educativo: ESO, Bachillerato Tecnológico y 1.º de ASIR.</summary>
   </entry>
@@ -45,8 +45,8 @@
   <!-- ===== NOTICIA 3 ===== -->
   <entry>
     <title>Nueva sección: Hobbies</title>
-    <link href="https://tuusuario.github.io/#hobbies"/>
-    <id>https://tuusuario.github.io/#hobbies</id>
+    <link href="https://cusean21.github.io/Informacion-Personal/#hobbies"/>
+    <id>https://cusean21.github.io/Informacion-Personal/#hobbies</id>
     <updated>2026-11-04T10:00:00+01:00</updated>
     <summary>Lo que hago en mi tiempo libre: videojuegos, música y deporte.</summary>
   </entry>
